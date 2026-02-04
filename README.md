@@ -98,10 +98,10 @@ The API will be available at `http://localhost:8000`
 ```json
 {
   "challan_no": "CH-101",
-  "student_name": "Adeel Ahmed",
+  "student_name": "Umair",
   "roll_number": "232201010",
   "class_name": "BSCS-5-A",
-  "email": "adeelahmed@example.com",
+  "email": "umair@example.com",
   "expiry_date": "2025-05-20",
   "status": "pending",
   "created_at": "2025-12-28T15:30:00"
